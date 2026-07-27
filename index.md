@@ -41,4 +41,4 @@ Je peux mettre à jour ma politique de confidentialité de temps à autre. Par c
 
 ## 8. Me contacter
 
-Si vous avez des questions ou des suggestions concernant ma politique de confidentialité, n'hésitez pas à me contacter à l'adresse suivante : **[Ton adresse email Gmail de développeur]**
+Si vous avez des questions ou des suggestions concernant ma politique de confidentialité, n'hésitez pas à me contacter à l'adresse suivante : jeux.paul1234@gmail.com
